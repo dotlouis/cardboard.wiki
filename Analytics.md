@@ -1,5 +1,3 @@
-# Analytics
-
 Cardboard uses [Google Analytics](https://www.google.com/analytics/) to collect some usage data.
 Data collected does not contain any personal information such as (but not limited to) bookmarks, links, downloads and apps.
 
