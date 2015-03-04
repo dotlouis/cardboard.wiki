@@ -3,7 +3,7 @@ Data collected does not include any personal information such as (but not limite
 
 ### Why collect data ?
 
-Analytics allows to have a better insight of which card is the most used, and how. This allow the developper(s) to take better decisions on what to improve based on what users like or don't like.
+Analytics helps having better insights of which cards is the most used, and how. This allows the developper(s) to take better decisions on what to improve based on what users like or don't like.
 
 ### What is collected ?
 
