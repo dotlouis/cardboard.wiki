@@ -20,10 +20,10 @@ This may be the most intimidating if you've never touched code before, however t
 
 1. Download the .zip or .tar.gz file from the [release you want](https://github.com/virtual-dev/cardboard/releases)
 2. Extract the archive
-3. You need to have bower installed. [See how](http://bower.io/#install-bower)
-4. In your terminal `cd` into the newly extracted folder and type `bower install`.
-Bower will install the required dependencies.
-5. Once it's done. Go to the created `bower_components/chrome-platform-analytics` folder and delete the `src` directory (which causes errors on install)
+3. [Only v2.0.0 and above] you need to have bower installed. [See how](http://bower.io/#install-bower)
+  1. In your terminal `cd` into the newly extracted folder and type `bower install`.
+  Bower will install the required dependencies.
+  2. Once it's done. Go to the created `bower_components/chrome-platform-analytics` folder and delete the `src` directory (which causes errors on install)
 6. Now in your browser, go to chrome://extensions
 7. Tick the checkbox `Developer mode` in the top right corner
 8. Click the button `Load unpacked extension...`
